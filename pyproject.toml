@@ -4,14 +4,14 @@ version = "0.1.0"
 description = "Registro de incidencias de videovigilancia en el Callao"
 requires-python = ">=3.14"
 dependencies = [
-    "curl-cffi==0.15.0",
-    "matplotlib==3.11.0",
-    "pandas==3.0.3",
-    "pydantic==2.13.4",
-    "pydantic-settings==2.14.2",
-    "shapely==2.1.2",
+    "curl-cffi==0.17.0",
+    "matplotlib==3.11.2",
+    "pandas==3.1.0",
+    "pydantic==2.14.1",
+    "pydantic-settings==2.16.1",
+    "shapely==2.2.0",
     "tabulate==0.10.0",
-    "tortoise-orm[accel,asyncpg]==1.1.7",
+    "tortoise-orm[accel,asyncpg]==1.1.9",
 ]
 
 [build-system]

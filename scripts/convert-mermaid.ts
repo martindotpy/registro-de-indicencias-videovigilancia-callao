@@ -17,7 +17,7 @@ await Promise.all(
       )
 
       await $`mkdir -p ${path.dirname(outputFilePath)}`
-      await $`mmdc -c mermaid-config.json -i ${path.join(srcDir, relativePath)} -o ${outputFilePath} -b transparent`
+      await $`bunx --bun mmdc -c mermaid-config.json -i ${path.join(srcDir, relativePath)} -o ${outputFilePath} -b transparent`
 
       console.log(`Generated ${outputFilePath}`)
     }

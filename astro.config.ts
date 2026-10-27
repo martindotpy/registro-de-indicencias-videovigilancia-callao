@@ -1,3 +1,4 @@
+import { unified } from "@astrojs/markdown-remark"
 import sitemap from "@astrojs/sitemap"
 import starlight from "@astrojs/starlight"
 import tailwindcss from "@tailwindcss/vite"
@@ -21,6 +22,10 @@ const site =
 export default defineConfig({
   site,
   trailingSlash: "never",
+
+  markdown: {
+    processor: unified(),
+  },
 
   integrations: [
     mermaid(),
